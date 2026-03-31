@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My College</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+    }
+
+    header {
+      background: linear-gradient(90deg, #004aad, #007bff);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #002f6c;
+    }
+
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      display: block;
+    }
+
+    nav a:hover {
+      background: #0056d2;
+    }
+
+    .hero {
+      height: 300px;
+      background: url('https://images.unsplash.com/photo-1580582932707-520aed937b7b') no-repeat center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 32px;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    .section {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .cards {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      width: 250px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    footer {
+      background: #002f6c;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ABC College</h1>
+  <p>Empowering Your Future</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <a href="#">Courses</a>
+  <a href="#">Admissions</a>
+  <a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+  Welcome to Our College
+</div>
+
+<section class="section">
+  <h2>About Us</h2>
+  <p>Our college provides world-class education with modern facilities and experienced faculty.</p>
+</section>
+
+<section class="section">
+  <h2>Our Courses</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>B.Sc Computer Science</h3>
+      <p>Learn programming, AI, and data science.</p>
+    </div>
+    <div class="card">
+      <h3>BBA</h3>
+      <p>Build your business and management skills.</p>
+    </div>
+    <div class="card">
+      <h3>B.Com</h3>
+      <p>Master accounting and finance concepts.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Contact Us</h2>
+  <p>Email: info@abccollege.com</p>
+  <p>Phone: +91 9876543210</p>
+</section>
+
+<footer>
+  <p>© 2026 ABC College. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
